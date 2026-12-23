@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vatsal Labs - Browser Extensions & MacOS Apps</title>
-    <meta name="description" content="Vatsal Labs builds productivity and privacy tools — browser extensions for Chrome, Firefox, and Edge, plus native MacOS apps for terminal and screen capture.">
+    <meta name="description" content="Vatsal Labs builds productivity and privacy tools — browser extensions for Chrome, Firefox, and Edge, plus native MacOS apps for call transcripts, terminal and screen capture.">
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="apple-touch-icon" href="/favicon.png">
     <link rel="canonical" href="https://www.vatsallabs.com/" />
@@ -229,6 +229,19 @@
             border-color: var(--accent);
         }
         .pill-secondary:hover { background: var(--accent); color: #fff; }
+        .pill-soon { color: var(--text-muted); border-color: var(--border); }
+
+        .product-video {
+            display: block;
+            width: 100%;
+            max-width: 820px;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            background: #1f2233;
+        }
 
         .carousel {
             position: relative;
@@ -436,7 +449,7 @@
         <h1>Productivity, built simply.</h1>
         <p>Native MacOS apps and browser extensions for people who like their tools to feel sharp, fast, and out of the way.</p>
         <div class="hero-stats">
-            <span>2 MacOS Apps</span>
+            <span>3 MacOS Apps</span>
             <span>9 Extensions</span>
             <span><strong style="color: var(--text);">1000</strong> Installs</span>
             <span>3 Browsers</span>
@@ -444,8 +457,27 @@
         </div>
     </section>
 
-    <!-- ArcTerm -->
+    <!-- ArcMemos -->
     <section class="product" id="macos">
+        <div class="product-inner">
+            <img src="icons/ArcMemos.png" alt="ArcMemos icon" class="product-icon">
+            <p class="product-eyebrow">MacOS · Call Transcripts</p>
+            <h2>ArcMemos</h2>
+            <p class="product-tagline">Both sides of every call, written down. Records your voice and your Mac’s audio, then shows who said what.</p>
+            <p class="product-subnote">Transcribed on your Mac. No account, and nothing uploaded.</p>
+            <div class="product-cta">
+                <span class="pill pill-soon">Coming soon to the Mac App Store</span>
+            </div>
+            <video class="product-video" controls playsinline preload="metadata" poster="videos/ArcMemos.jpg" width="1920" height="1080" aria-label="ArcMemos in 29 seconds, with music">
+                <source src="videos/ArcMemos.mp4" type="video/mp4">
+            </video>
+            <p class="product-meta"><a href="/privacy#arcmemos">Privacy</a> &nbsp;·&nbsp; <a href="https://github.com/vatsalraicha/ArcMemos_Support" target="_blank" rel="noopener noreferrer">Support</a></p>
+            <p class="product-meta"><strong>Stack:</strong> Swift · SwiftUI · Core Audio · WhisperKit · Core ML</p>
+        </div>
+    </section>
+
+    <!-- ArcTerm -->
+    <section class="product">
         <div class="product-inner">
             <img src="icons/ArcTerm.png" alt="ArcTerm icon" class="product-icon">
             <p class="product-eyebrow">MacOS · Terminal</p>
